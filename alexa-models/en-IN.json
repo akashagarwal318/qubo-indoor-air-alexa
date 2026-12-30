@@ -1,0 +1,107 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "room air report",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "HelloWorldIntent",
+          "slots": [],
+          "samples": [
+            "hello",
+            "how are you",
+            "say hi world",
+            "say hi",
+            "hi",
+            "say hello world",
+            "say hello"
+          ]
+        },
+        {
+          "name": "GetAirQualityIntent",
+          "slots": [
+            {
+              "name": "Room",
+              "type": "PURIFIER_ROOM"
+            }
+          ],
+          "samples": [
+            "{Room}",
+            "what is the air quality in the {Room}",
+            "what is the aqi in the {Room}",
+            "what is the current aqi",
+            "what is the air quality",
+            "tell me the purifier reading",
+            "what is the indoor aqi",
+            "what is the air quality in my room",
+            "{Room} aqi",
+            "{Room} air quality",
+            "air quality in the {Room}",
+            "aqi in the {Room}",
+            "tell me the reading for {Room}",
+            "what is the reading for {Room}",
+            "how is the air in the {Room}"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "PURIFIER_ROOM",
+          "values": [
+            {
+              "id": "living",
+              "name": {
+                "value": "living room",
+                "synonyms": [
+                  "living",
+                  "lounge"
+                ]
+              }
+            },
+            {
+              "id": "guest",
+              "name": {
+                "value": "guest room",
+                "synonyms": [
+                  "guest",
+                  "guest bedroom"
+                ]
+              }
+            },
+            {
+              "id": "both",
+              "name": {
+                "value": "both rooms",
+                "synonyms": [
+                  "both",
+                  "all rooms",
+                  "home",
+                  "whole house"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

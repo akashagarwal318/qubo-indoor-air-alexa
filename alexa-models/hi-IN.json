@@ -1,0 +1,92 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "air guru",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "GetAirQualityIntent",
+          "slots": [
+            {
+              "name": "Room",
+              "type": "PURIFIER_ROOM"
+            }
+          ],
+          "samples": [
+            "{Room}",
+            "{Room} की हवा कैसी है",
+            "{Room} का AQI बताओ",
+            "{Room} की air quality क्या है",
+            "{Room} की reading बताओ",
+            "{Room} का pollution बताओ",
+            "{Room} में pollution कितना है",
+            "{Room} की हवा",
+            "AQI बताओ",
+            "हवा कैसी है",
+            "air quality बताओ"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "PURIFIER_ROOM",
+          "values": [
+            {
+              "id": "living",
+              "name": {
+                "value": "living room",
+                "synonyms": [
+                  "बैठक",
+                  "बैठक का कमरा",
+                  "living"
+                ]
+              }
+            },
+            {
+              "id": "guest",
+              "name": {
+                "value": "guest room",
+                "synonyms": [
+                  "मेहमानों का कमरा",
+                  "guest"
+                ]
+              }
+            },
+            {
+              "id": "both",
+              "name": {
+                "value": "दोनों कमरे",
+                "synonyms": [
+                  "दोनों कमरों",
+                  "घर",
+                  "पूरा घर",
+                  "both rooms",
+                  "home"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
