@@ -25,7 +25,7 @@ def air_quality(h):
 	if value is None:
 		msg = f"I couldn't get a current reading from the {room} purifier."
 	else:
-		msg = f"The {room} purifier reads {value}."
+		msg = f"The {room} purifier's current PM 2.5 reading is {value}."
 	return h.response_builder.speak(msg).response
 @sb.request_handler(is_intent_name("AMAZON.HelpIntent"))
 def help_intent(h):
