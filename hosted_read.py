@@ -19,14 +19,14 @@ async def read_room(room):
                 async with listener:
                         await listener.wait_subscribed()
                         def receive(e):
-                                if e.device_uuid == d.device_id:
+                                if e.device_uuid == d.device_id and str(e.parameters.get("PM25")).isdigit():
                                         results.append(e.parameters.get("PM25"))
                         listener.add_event_listener(receive, service="aqiStatus")
                         await listener.publish_service_command(device_uuid=d.device_id, service="aqiRefresh", command="refresh", unit_uuid=d.unit_id)
                         for _ in range(40):
                                 if results:
                                         value = str(results[-1])
-                                        return int(value) if value.isdigit() and int(value) > 0 else None
+                                        if value.isdigit(): return int(value)
                                 await asyncio.sleep(0.1)
                         return None
 
